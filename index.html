@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Market</title>
+    <meta
+      name="description"
+      content="Local Market helps neighborhoods discover fresh products and trusted local sellers."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a href="#" class="logo-wrap">
+          <span class="logo">Local Market</span>
+          <span class="logo-sub">Premium neighborhood marketplace</span>
+        </a>
+        <button class="menu-btn" aria-label="Toggle menu">Menu</button>
+        <nav class="links">
+          <a href="#products">Products</a>
+          <a href="#sellers">Sellers</a>
+          <a href="#about">About</a>
+          <a href="#contact" class="btn small">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <p class="tag">Fresh • Affordable • Nearby</p>
+            <h1>Your neighborhood market, now online.</h1>
+            <p>
+              Discover daily essentials from trusted local vendors. Shop smart,
+              support local businesses, and save time.
+            </p>
+            <div class="hero-actions">
+              <a href="#products" class="btn">Explore Products</a>
+              <a href="#contact" class="btn ghost">Become a Seller</a>
+            </div>
+          </div>
+          <div class="panel">
+            <img
+              class="hero-image"
+              src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=900&q=80"
+              alt="Fresh vegetables displayed in a local market"
+            />
+            <h2>Today&apos;s highlights</h2>
+            <ul>
+              <li>Farm-fresh vegetables delivered same day</li>
+              <li>Bakery specials with up to 20% discount</li>
+              <li>Trusted dairy from local producers</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="products" class="section">
+        <div class="container">
+          <div class="section-head">
+            <h2>Popular products</h2>
+            <div class="filters">
+              <button class="filter active" data-category="all">All</button>
+              <button class="filter" data-category="vegetables">Vegetables</button>
+              <button class="filter" data-category="fruits">Fruits</button>
+              <button class="filter" data-category="dairy">Dairy</button>
+            </div>
+          </div>
+          <div class="products">
+            <article class="card" data-category="vegetables">
+              <img
+                src="https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=700&q=80"
+                alt="Fresh organic tomatoes"
+                loading="lazy"
+              />
+              <h3>Organic Tomato</h3>
+              <p>Freshly harvested, pesticide-free.</p>
+              <strong>₹40 / kg</strong>
+            </article>
+            <article class="card" data-category="fruits">
+              <img
+                src="https://images.unsplash.com/photo-1553279768-865429fa0078?auto=format&fit=crop&w=700&q=80"
+                alt="Seasonal ripe mangoes"
+                loading="lazy"
+              />
+              <h3>Seasonal Mango</h3>
+              <p>Sweet and ripe directly from farms.</p>
+              <strong>₹120 / kg</strong>
+            </article>
+            <article class="card" data-category="dairy">
+              <img
+                src="https://images.unsplash.com/photo-1550583724-b2692b85b150?auto=format&fit=crop&w=700&q=80"
+                alt="Fresh milk poured into a glass"
+                loading="lazy"
+              />
+              <h3>Pure Cow Milk</h3>
+              <p>Morning collected, quality tested.</p>
+              <strong>₹55 / liter</strong>
+            </article>
+            <article class="card" data-category="vegetables">
+              <img
+                src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=80"
+                alt="Bag of fresh potatoes"
+                loading="lazy"
+              />
+              <h3>Potato Pack</h3>
+              <p>Cleaned and sorted for daily cooking.</p>
+              <strong>₹30 / kg</strong>
+            </article>
+            <article class="card" data-category="fruits">
+              <img
+                src="https://images.unsplash.com/photo-1528825871115-3581a5387919?auto=format&fit=crop&w=700&q=80"
+                alt="Fresh yellow bananas"
+                loading="lazy"
+              />
+              <h3>Banana Bunch</h3>
+              <p>Rich in taste and naturally ripened.</p>
+              <strong>₹45 / dozen</strong>
+            </article>
+            <article class="card" data-category="dairy">
+              <img
+                src="https://images.unsplash.com/photo-1633337474564-1d9478ca4e2e?auto=format&fit=crop&w=700&q=80"
+                alt="Homemade paneer cubes"
+                loading="lazy"
+              />
+              <h3>Homemade Paneer</h3>
+              <p>Soft texture with rich protein value.</p>
+              <strong>₹90 / 250g</strong>
+            </article>
+            <article class="card" data-category="vegetables">
+              <img
+                src="https://images.unsplash.com/photo-1590165482129-1b8b27698780?auto=format&fit=crop&w=700&q=80"
+                alt="Fresh carrots arranged in bunches"
+                loading="lazy"
+              />
+              <h3>Crunchy Carrot</h3>
+              <p>Fresh and sweet, ideal for salads and cooking.</p>
+              <strong>₹50 / kg</strong>
+            </article>
+            <article class="card" data-category="fruits">
+              <img
+                src="https://images.unsplash.com/photo-1579613832125-5d34a13ffe2a?auto=format&fit=crop&w=700&q=80"
+                alt="Red apples in a basket"
+                loading="lazy"
+              />
+              <h3>Red Apple</h3>
+              <p>Premium, juicy apples picked at peak freshness.</p>
+              <strong>₹180 / kg</strong>
+            </article>
+            <article class="card" data-category="dairy">
+              <img
+                src="https://images.unsplash.com/photo-1628088062854-d1870b4553da?auto=format&fit=crop&w=700&q=80"
+                alt="Creamy yogurt in glass jars"
+                loading="lazy"
+              />
+              <h3>Fresh Curd</h3>
+              <p>Thick homemade curd prepared every morning.</p>
+              <strong>₹60 / 500g</strong>
+            </article>
+            <article class="card" data-category="vegetables">
+              <img
+                src="https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?auto=format&fit=crop&w=700&q=80"
+                alt="Fresh green spinach leaves"
+                loading="lazy"
+              />
+              <h3>Farm Spinach</h3>
+              <p>Iron-rich leafy greens, freshly packed daily.</p>
+              <strong>₹35 / bunch</strong>
+            </article>
+            <article class="card" data-category="fruits">
+              <img
+                src="https://images.unsplash.com/photo-1605027990121-cbae9e0642df?auto=format&fit=crop&w=700&q=80"
+                alt="Fresh oranges stacked in market"
+                loading="lazy"
+              />
+              <h3>Sweet Orange</h3>
+              <p>Vitamin-rich citrus with naturally balanced sweetness.</p>
+              <strong>₹95 / kg</strong>
+            </article>
+            <article class="card" data-category="dairy">
+              <img
+                src="https://images.unsplash.com/photo-1452195100486-9cc805987862?auto=format&fit=crop&w=700&q=80"
+                alt="Cheese slices on wooden board"
+                loading="lazy"
+              />
+              <h3>Artisan Cheese</h3>
+              <p>Handcrafted cheese blocks with rich flavor.</p>
+              <strong>₹140 / 200g</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="sellers" class="section alt">
+        <div class="container">
+          <h2>Top local sellers</h2>
+          <div class="seller-grid">
+            <article class="seller">
+              <img
+                src="https://images.unsplash.com/photo-1488459716781-31db52582fe9?auto=format&fit=crop&w=700&q=80"
+                alt="Local farm produce stall"
+                loading="lazy"
+              />
+              <h3>Green Valley Farms</h3>
+              <p>Vegetables and herbs from nearby villages.</p>
+            </article>
+            <article class="seller">
+              <img
+                src="https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=700&q=80"
+                alt="Local dairy seller with fresh milk products"
+                loading="lazy"
+              />
+              <h3>Sunrise Dairy</h3>
+              <p>Milk, curd, and paneer delivered every morning.</p>
+            </article>
+            <article class="seller">
+              <img
+                src="https://images.unsplash.com/photo-1619566636858-adf3ef46400b?auto=format&fit=crop&w=700&q=80"
+                alt="Assorted fresh fruits at market"
+                loading="lazy"
+              />
+              <h3>City Fresh Fruits</h3>
+              <p>Premium handpicked fruit baskets.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="container">
+          <div class="about-wrap">
+            <div class="about-main">
+              <p class="contact-tag">About us</p>
+              <h2>A trusted digital partner for neighborhood commerce.</h2>
+              <img
+                class="about-image"
+                src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80"
+                alt="Professional local market storefront"
+                loading="lazy"
+              />
+              <p>
+                Local Market is built to modernize local shopping while
+                preserving the trust and quality of traditional markets. We
+                connect families with verified sellers and help small businesses
+                grow through reliable online visibility.
+              </p>
+              <p>
+                Our platform combines curated product discovery, dependable local
+                delivery support, and seller-first tools that make neighborhood
+                commerce efficient and future-ready.
+              </p>
+              <div class="about-stats">
+                <article>
+                  <strong>250+</strong>
+                  <span>Verified local sellers</span>
+                </article>
+                <article>
+                  <strong>12k+</strong>
+                  <span>Monthly active buyers</span>
+                </article>
+                <article>
+                  <strong>98%</strong>
+                  <span>On-time fulfillment rate</span>
+                </article>
+              </div>
+            </div>
+            <div class="about-points">
+              <article>
+                <h3>Our Mission</h3>
+                <p>Make fresh, local shopping faster, easier, and dependable.</p>
+              </article>
+              <article>
+                <h3>Our Standards</h3>
+                <p>Verified vendors, transparent pricing, and quality-first sourcing.</p>
+              </article>
+              <article>
+                <h3>Our Impact</h3>
+                <p>Supporting local jobs and helping communities shop sustainably.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container">
+          <div class="contact-wrap">
+            <div class="contact-info">
+              <p class="contact-tag">Get in touch</p>
+              <h2>Let&apos;s grow your local market business.</h2>
+              <p>
+                Reach us for bulk orders, vendor onboarding, and support. Our team
+                responds quickly with practical solutions.
+              </p>
+              <div class="info-list">
+                <article>
+                  <h3>Visit</h3>
+                  <p>14 Market Street, City Center</p>
+                </article>
+                <article>
+                  <h3>Call</h3>
+                  <p>+91 98765 43210</p>
+                </article>
+                <article>
+                  <h3>Email</h3>
+                  <p>hello@localmarket.com</p>
+                </article>
+              </div>
+            </div>
+
+            <form class="contact-form">
+              <h3>Send us a message</h3>
+              <label for="name">Name</label>
+              <input id="name" type="text" placeholder="Your name" required />
+              <label for="phone">Phone</label>
+              <input id="phone" type="tel" placeholder="Your phone number" required />
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                rows="4"
+                placeholder="What do you need from your local market?"
+                required
+              ></textarea>
+              <button type="submit" class="btn">Send Message</button>
+              <p class="note" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <h3>Local Market</h3>
+          <p>
+            A trusted platform connecting families with verified local sellers
+            for fresh, reliable daily essentials.
+          </p>
+        </div>
+        <div>
+          <h4>Quick links</h4>
+          <ul class="footer-links">
+            <li><a href="#products">Products</a></li>
+            <li><a href="#sellers">Sellers</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+919876543210">+91 98765 43210</a></li>
+            <li><a href="mailto:hello@localmarket.com">hello@localmarket.com</a></li>
+            <li>14 Market Street, City Center</li>
+            <li>Mon-Sat: 8:00 AM - 8:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© <span id="year"></span> Local Market. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
